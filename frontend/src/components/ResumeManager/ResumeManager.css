@@ -183,3 +183,69 @@
     color:#64748B;
 
 }
+
+.resume-actions button{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 15px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+.resume-actions button:first-child{
+
+    background:#3B82F6;
+
+    color:white;
+
+}
+
+.resume-actions button:nth-child(2){
+
+    background:#8B5CF6;
+
+    color:white;
+
+}
+
+.resume-actions button{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 16px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-size:14px;
+}
+
+.view{
+    background:#3B82F6;
+}
+
+.download{
+    background:#8B5CF6;
+}
+
+.analyze{
+    background:#10B981;
+}
+
+.delete{
+    background:#EF4444;
+}
+
+.resume-actions button:hover{
+    opacity:.9;
+}
