@@ -1,0 +1,83 @@
+.recent-activity{
+
+    margin-top:50px;
+
+}
+
+.recent-activity h2{
+
+    color:#0F172A;
+
+    margin-bottom:25px;
+
+}
+
+.activity-list{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.activity-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:18px 0;
+
+    border-bottom:1px solid #E2E8F0;
+
+}
+
+.activity-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.activity-icon{
+
+    width:55px;
+
+    height:55px;
+
+    background:#2563EB;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+}
+
+.activity-content h4{
+
+    color:#0F172A;
+
+    margin-bottom:6px;
+
+}
+
+.activity-content p{
+
+    color:#64748B;
+
+    font-size:14px;
+
+}

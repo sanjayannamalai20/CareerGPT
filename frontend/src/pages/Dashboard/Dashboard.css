@@ -1,0 +1,35 @@
+.dashboard{
+    display:flex;
+    min-height:100vh;
+    background:#F1F5F9;
+}
+
+.dashboard-content{
+    flex:1;
+}
+
+.dashboard-body{
+     padding:40px;
+}
+
+.dashboard-body h1{
+    color:#0F172A;
+    margin-bottom:15px;
+}
+
+.dashboard-body p{
+    color:#64748B;
+    line-height:28px;
+}
+
+.dashboard-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:30px;
+
+    margin-top:40px;
+
+}

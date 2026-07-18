@@ -1,0 +1,21 @@
+.dashboard{
+
+    display:flex;
+
+    min-height:100vh;
+
+    background:#F1F5F9;
+
+}
+
+.dashboard-content{
+
+    flex:1;
+
+}
+
+.dashboard-body{
+
+    padding:40px;
+
+}

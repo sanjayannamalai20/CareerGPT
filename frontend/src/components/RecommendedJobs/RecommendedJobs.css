@@ -1,0 +1,133 @@
+.recommended-jobs{
+
+    margin-top:50px;
+
+}
+
+.recommended-jobs h2{
+
+    margin-bottom:25px;
+
+    color:#0F172A;
+
+}
+
+.jobs-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.job-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.job-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.job-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.bookmark{
+
+    color:#2563EB;
+
+    cursor:pointer;
+
+}
+
+.job-card h3{
+
+    color:#0F172A;
+
+}
+
+.job-card h4{
+
+    margin:12px 0;
+
+    color:#2563EB;
+
+}
+
+.job-card p{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin:10px 0;
+
+    color:#64748B;
+
+}
+
+.skills{
+
+    display:inline-block;
+
+    background:#E0F2FE;
+
+    color:#0369A1;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    margin:15px 0;
+
+    font-size:14px;
+
+}
+
+.job-card button{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563EB;
+
+    color:white;
+
+    cursor:pointer;
+
+    margin-top:15px;
+
+}
+
+.job-card button:hover{
+
+    background:#1D4ED8;
+
+}
